@@ -1,0 +1,277 @@
+[
+  {
+    "cause": "Rising inflation",
+    "relation": "increased",
+    "effect": "food prices"
+  },
+  {
+    "cause": "Heavy rainfall",
+    "relation": "caused",
+    "effect": "severe flooding in the coastal region"
+  },
+  {
+    "cause": "Poor network configuration",
+    "relation": "led to",
+    "effect": "repeated system failures"
+  },
+  {
+    "cause": "Smoking",
+    "relation": "increases",
+    "effect": "the risk of lung cancer"
+  },
+  {
+    "cause": "Government subsidies",
+    "relation": "reduced",
+    "effect": "fuel prices for consumers"
+  },
+  {
+    "cause": "Supply chain disruptions",
+    "relation": "caused",
+    "effect": "product shortages"
+  },
+  {
+    "cause": "Deforestation",
+    "relation": "contributes to",
+    "effect": "biodiversity loss"
+  },
+  {
+    "cause": "software update",
+    "relation": "improved",
+    "effect": "system performance"
+  },
+  {
+    "cause": "Lack of exercise",
+    "relation": "leads to",
+    "effect": "obesity"
+  },
+  {
+    "cause": "Higher taxes",
+    "relation": "reduced",
+    "effect": "consumer spending"
+  },
+  {
+    "cause": "Prolonged drought",
+    "relation": "reduced",
+    "effect": "agricultural productivity"
+  },
+  {
+    "cause": "Excessive screen time",
+    "relation": "caused",
+    "effect": "eye strain"
+  },
+  {
+    "cause": "New security policies",
+    "relation": "prevented",
+    "effect": "unauthorized system access"
+  },
+  {
+    "cause": "High cholesterol",
+    "relation": "increases",
+    "effect": "the risk of heart disease"
+  },
+  {
+    "cause": "Power outages",
+    "relation": "disrupted",
+    "effect": "communication networks"
+  },
+  {
+    "cause": "Poor road maintenance",
+    "relation": "led to",
+    "effect": "multiple traffic accidents"
+  },
+  {
+    "cause": "Heavy snowfall",
+    "relation": "caused",
+    "effect": "flight cancellations"
+  },
+  {
+    "cause": "Rising sea levels",
+    "relation": "threaten",
+    "effect": "coastal infrastructure"
+  },
+  {
+    "cause": "Inadequate sleep",
+    "relation": "reduces",
+    "effect": "cognitive performance"
+  },
+  {
+    "cause": "Regular exercise",
+    "relation": "improves",
+    "effect": "cardiovascular health"
+  },
+  {
+    "cause": "Industrial emissions",
+    "relation": "contributed to",
+    "effect": "air pollution"
+  },
+  {
+    "cause": "Software bugs",
+    "relation": "triggered",
+    "effect": "unexpected application crashes"
+  },
+  {
+    "cause": "Delayed shipments",
+    "relation": "caused",
+    "effect": "inventory shortages"
+  },
+  {
+    "cause": "Strong winds",
+    "relation": "damaged",
+    "effect": "electrical transmission lines"
+  },
+  {
+    "cause": "Water contamination",
+    "relation": "caused",
+    "effect": "widespread illness"
+  },
+  {
+    "cause": "Lower interest rates",
+    "relation": "stimulated",
+    "effect": "consumer borrowing"
+  },
+  {
+    "cause": "Budget cuts",
+    "relation": "reduced",
+    "effect": "staffing levels"
+  },
+  {
+    "cause": "Increased demand",
+    "relation": "caused",
+    "effect": "prices to rise"
+  },
+  {
+    "cause": "Cyberattacks",
+    "relation": "disrupted",
+    "effect": "online banking services"
+  },
+  {
+    "cause": "Lack of training",
+    "relation": "resulted in",
+    "effect": "operational mistakes"
+  },
+  {
+    "cause": "Poor ventilation",
+    "relation": "increased",
+    "effect": "the spread of airborne diseases"
+  },
+  {
+    "cause": "Flooding",
+    "relation": "damaged",
+    "effect": "transportation infrastructure"
+  },
+  {
+    "cause": "Machine overheating",
+    "relation": "caused",
+    "effect": "production delays"
+  },
+  {
+    "cause": "Soil erosion",
+    "relation": "reduced",
+    "effect": "crop yields"
+  },
+  {
+    "cause": "Defective batteries",
+    "relation": "caused",
+    "effect": "devices to malfunction"
+  },
+  {
+    "cause": "Prolonged exposure to sunlight",
+    "relation": "caused",
+    "effect": "skin damage"
+  },
+  {
+    "cause": "Rising fuel costs",
+    "relation": "increased",
+    "effect": "transportation expenses"
+  },
+  {
+    "cause": "A software vulnerability",
+    "relation": "allowed",
+    "effect": "attackers to gain unauthorized access"
+  },
+  {
+    "cause": "Heavy traffic congestion",
+    "relation": "led to",
+    "effect": "significant delivery delays"
+  },
+  {
+    "cause": "Excessive fertilizer use",
+    "relation": "contributed to",
+    "effect": "water pollution"
+  },
+  {
+    "cause": "Insufficient cybersecurity measures",
+    "relation": "increased",
+    "effect": "the risk of data breaches"
+  },
+  {
+    "cause": "Strong earthquakes",
+    "relation": "damaged",
+    "effect": "residential buildings"
+  },
+  {
+    "cause": "High humidity",
+    "relation": "promoted",
+    "effect": "mold growth"
+  },
+  {
+    "cause": "Declining consumer confidence",
+    "relation": "reduced",
+    "effect": "retail sales"
+  },
+  {
+    "cause": "Equipment failure",
+    "relation": "caused",
+    "effect": "production to stop temporarily"
+  },
+  {
+    "cause": "Air pollution",
+    "relation": "increases",
+    "effect": "the likelihood of respiratory illnesses"
+  },
+  {
+    "cause": "Overfishing",
+    "relation": "contributed to",
+    "effect": "the decline of marine biodiversity"
+  },
+  {
+    "cause": "Poor financial planning",
+    "relation": "resulted in",
+    "effect": "budget overruns"
+  },
+  {
+    "cause": "Continuous rainfall",
+    "relation": "triggered",
+    "effect": "landslides"
+  },
+  {
+    "cause": "Weak passwords",
+    "relation": "enabled",
+    "effect": "unauthorized access to user accounts"
+  },
+  {
+    "cause": "Economic sanctions",
+    "relation": "reduced",
+    "effect": "international trade activity"
+  },
+  {
+    "cause": "Inadequate maintenance",
+    "relation": "caused",
+    "effect": "machinery breakdowns"
+  },
+  {
+    "cause": "Climate change",
+    "relation": "intensified",
+    "effect": "the frequency of extreme weather events"
+  },
+  {
+    "cause": "Network latency",
+    "relation": "reduced",
+    "effect": "the performance of cloud applications"
+  },
+  {
+    "cause": "Rising temperatures",
+    "relation": "accelerated",
+    "effect": "glacier melting"
+  }
+]
